@@ -31,16 +31,16 @@ Our logo reflects molecular organization and connectivity within chemical space.
 
 <br>
 
-## Online Services
-- **[LigandHub](https://nanobiostructuresrg.github.io/LigandHub/)** — Cheminformatics Workflow Platform (under development).
-
-<br>
-
 ## Scientific Magazine
 
 | Name | Description | Resources |
 |---|---|---|
 | <img src="assets/packages/logo_sp.png" alt="SP logo" style="width:32px; height:32px; object-fit:contain; vertical-align:middle; margin-right:8px;"> **[Science in Perspective](https://scienceinperspective.org/)** | Independent Bilingual Science Magazine. | [Zenodo](https://zenodo.org/communities/science-in-perspective/) · [Bluesky](https://bsky.app/profile/scienceinperspective.org) |
+
+<br>
+
+## Online Services
+- **[LigandHub](https://nanobiostructuresrg.github.io/LigandHub/)** — Cheminformatics Workflow Platform (under development).
 
 <br>
 
